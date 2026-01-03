@@ -58,7 +58,7 @@ The system also supports **multi-stop route planning** and allows users to custo
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                         FRONTEND                                 │
+│                         FRONTEND                                │
 │  React 18 + Leaflet Map (Port 3000)                             │
 │  ─────────────────────────────────────────                      │
 │  • City selection (Origin/Destination)                          │
@@ -70,7 +70,7 @@ The system also supports **multi-stop route planning** and allows users to custo
                           │ HTTP REST API
                           ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                         BACKEND                                  │
+│                         BACKEND                                 │
 │  Express.js Server (Port 3001)                                  │
 │  ─────────────────────────────────────────                      │
 │  • RESTful API endpoints                                        │
@@ -81,7 +81,7 @@ The system also supports **multi-stop route planning** and allows users to custo
                           │ Bolt Protocol (Port 7687)
                           ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                         NEO4J DATABASE                           │
+│                         NEO4J DATABASE                          │
 │  Graph Data Model + GDS Library                                 │
 │  ─────────────────────────────────────────                      │
 │  • City nodes with coordinates & metadata                       │
